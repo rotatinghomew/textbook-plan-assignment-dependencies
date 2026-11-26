@@ -1,0 +1,42 @@
+[
+  {
+    "id": "prop-a",
+    "lead": "pub-a",
+    "offers": [
+      "found-r1",
+      "term-r2"
+    ],
+    "preferred_due": "2026-12-20",
+    "partial_replacement": true
+  },
+  {
+    "id": "prop-b",
+    "lead": "pub-b",
+    "offers": [
+      "up-r1",
+      "ext-r1"
+    ],
+    "preferred_due": "2026-12-22",
+    "partial_replacement": false
+  },
+  {
+    "id": "prop-c",
+    "lead": "pub-c",
+    "offers": [
+      "coast-r1",
+      "ext-r1"
+    ],
+    "preferred_due": "2026-12-25",
+    "partial_replacement": true
+  },
+  {
+    "id": "prop-d",
+    "lead": "pub-d",
+    "offers": [
+      "found-r2",
+      "terms-r1"
+    ],
+    "preferred_due": "2026-12-19",
+    "partial_replacement": true
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "u01",
+    "stage": "voc",
+    "required": true,
+    "allows_collaboration": false,
+    "title": "沟渠测绘基础"
+  },
+  {
+    "id": "u02",
+    "stage": "voc",
+    "required": true,
+    "allows_collaboration": false,
+    "title": "山地分册实践"
+  },
+  {
+    "id": "u03",
+    "stage": "voc",
+    "required": true,
+    "allows_collaboration": false,
+    "title": "滨海分册实践"
+  },
+  {
+    "id": "u04",
+    "stage": "voc",
+    "required": false,
+    "allows_collaboration": true,
+    "title": "水文拓展案例"
+  },
+  {
+    "id": "u05",
+    "stage": "voc",
+    "required": true,
+    "allows_collaboration": false,
+    "title": "现场术语索引"
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "found-r1",
+    "unit": "u01",
+    "version": "1",
+    "accepted_base": [],
+    "collaborators": [
+      "pub-a"
+    ]
+  },
+  {
+    "id": "found-r2",
+    "unit": "u01",
+    "version": "2",
+    "accepted_base": [],
+    "collaborators": [
+      "pub-d"
+    ]
+  },
+  {
+    "id": "up-r1",
+    "unit": "u02",
+    "version": "1",
+    "accepted_base": [
+      "found-r1"
+    ],
+    "collaborators": [
+      "pub-b"
+    ]
+  },
+  {
+    "id": "coast-r1",
+    "unit": "u03",
+    "version": "1",
+    "accepted_base": [
+      "found-r1",
+      "found-r2"
+    ],
+    "collaborators": [
+      "pub-c"
+    ]
+  },
+  {
+    "id": "terms-r1",
+    "unit": "u05",
+    "version": "1",
+    "accepted_base": [
+      "found-r2"
+    ],
+    "collaborators": [
+      "pub-d"
+    ]
+  },
+  {
+    "id": "term-r2",
+    "unit": "u05",
+    "version": "2",
+    "accepted_base": [
+      "found-r1"
+    ],
+    "collaborators": [
+      "pub-a"
+    ]
+  },
+  {
+    "id": "ext-r1",
+    "unit": "u04",
+    "version": "1",
+    "accepted_base": [
+      "up-r1",
+      "coast-r1"
+    ],
+    "collaborators": [
+      "pub-b",
+      "pub-c"
+    ]
+  }
+]

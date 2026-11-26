@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sample-a",
+    "edition": "found-r1",
+    "submitted": "2026-12-17",
+    "units_covered": [
+      "u01"
+    ],
+    "digest": "doc-cc7"
+  },
+  {
+    "id": "sample-b",
+    "edition": "up-r1",
+    "submitted": "2026-12-19",
+    "units_covered": [
+      "u02"
+    ],
+    "digest": "doc-wc2"
+  },
+  {
+    "id": "sample-c",
+    "edition": "coast-r1",
+    "submitted": "2026-12-22",
+    "units_covered": [
+      "u03"
+    ],
+    "digest": "doc-ad8"
+  },
+  {
+    "id": "sample-d",
+    "edition": "found-r2",
+    "submitted": "2026-12-19",
+    "units_covered": [],
+    "digest": "doc-je4"
+  }
+]

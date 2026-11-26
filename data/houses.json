@@ -1,0 +1,43 @@
+[
+  {
+    "id": "pub-a",
+    "stages": [
+      "voc"
+    ],
+    "approved": [
+      "u01",
+      "u04",
+      "u05"
+    ]
+  },
+  {
+    "id": "pub-b",
+    "stages": [
+      "voc"
+    ],
+    "approved": [
+      "u02",
+      "u04"
+    ]
+  },
+  {
+    "id": "pub-c",
+    "stages": [
+      "voc"
+    ],
+    "approved": [
+      "u03",
+      "u04"
+    ]
+  },
+  {
+    "id": "pub-d",
+    "stages": [
+      "voc"
+    ],
+    "approved": [
+      "u01",
+      "u05"
+    ]
+  }
+]

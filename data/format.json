@@ -1,0 +1,80 @@
+{
+  "documents": {
+    "units": [
+      "id",
+      "stage",
+      "required",
+      "allows_collaboration",
+      "title"
+    ],
+    "houses": [
+      "id",
+      "stages",
+      "approved"
+    ],
+    "drafts": [
+      "id",
+      "unit",
+      "version",
+      "accepted_base",
+      "collaborators"
+    ],
+    "proposals": [
+      "id",
+      "lead",
+      "offers",
+      "preferred_due",
+      "partial_replacement"
+    ],
+    "sample_evidence": [
+      "id",
+      "edition",
+      "submitted",
+      "units_covered",
+      "digest"
+    ]
+  },
+  "references": [
+    [
+      "houses",
+      "approved",
+      "units"
+    ],
+    [
+      "drafts",
+      "unit",
+      "units"
+    ],
+    [
+      "drafts",
+      "accepted_base",
+      "drafts"
+    ],
+    [
+      "drafts",
+      "collaborators",
+      "houses"
+    ],
+    [
+      "proposals",
+      "lead",
+      "houses"
+    ],
+    [
+      "proposals",
+      "offers",
+      "drafts"
+    ],
+    [
+      "sample_evidence",
+      "edition",
+      "drafts"
+    ],
+    [
+      "sample_evidence",
+      "units_covered",
+      "units"
+    ]
+  ],
+  "scoped_ids": {}
+}
